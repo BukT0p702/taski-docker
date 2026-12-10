@@ -25,7 +25,7 @@ services:
   gateway:
     image: buktop163/taski_gateway
     env_file: .env
-    restart: on-failure
+    restart: always
     volumes:
       - static_volume:/staticfiles/
     ports:
