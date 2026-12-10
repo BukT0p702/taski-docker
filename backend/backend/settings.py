@@ -12,7 +12,7 @@ ALLOWED_HOSTS = [
     'localhost',
     '123.123.123.123',
     '62.84.114.52',
-    'taski201.duckdns.org'
+    'taski201.duckdns.org',
 ]
 
 
